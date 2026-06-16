@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M2 (Pvt.) Limited | Official Corporate Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #2d3436;
+            background-color: #fafafa;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 30px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: rgba(20, 20, 20, 0.95);
+            backdrop-filter: blur(10px);
+            color: #fff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #d4af37; /* Gold Accent */
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #d4af37;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #d4af37;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 15, 15, 0.75), rgba(15, 15, 15, 0.75)), 
+                        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1920') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero-content h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            color: #dfdfdf;
+        }
+
+        .btn {
+            display: inline-block;
+            background: transparent;
+            color: #d4af37;
+            border: 2px solid #d4af37;
+            padding: 12px 40px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            border-radius: 0px;
+            transition: 0.4s ease;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: #111;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Profile/Details Section */
+        .profile-section {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 60px;
+            letter-spacing: 2px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background: #d4af37;
+            margin: 15px auto 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #fafafa;
+            padding: 40px 25px;
+            text-align: center;
+            border: 1px solid #eee;
+            transition: 0.3s ease-in-out;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            font-size: 0.8rem;
+            color: #888;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            letter-spacing: 1.5px;
+        }
+
+        .card p {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #111;
+        }
+
+        /* Location & Corporate Info Section */
+        .info-section {
+            padding: 80px 0;
+            background: #141414;
+            color: #fff;
+            text-align: center;
+            border-top: 1px solid #222;
+        }
+
+        .info-section h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            color: #d4af37;
+            letter-spacing: 1px;
+        }
+
+        .info-section p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            font-weight: 300;
+            color: #ccc;
+        }
+
+        .tax-badge {
+            display: inline-block;
+            background: #1c1c1c;
+            padding: 10px 25px;
+            border: 1px solid #333;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+        
+        .tax-badge strong {
+            color: #d4af37;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0a0a;
+            color: #555;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            border-top: 1px solid #1a1a1a;
+        }
+
+        footer p span {
+            color: #888;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            nav ul {
+                margin-top: 20px;
+            }
+            nav ul li a {
+                margin: 0 12px;
+            }
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .hero-content p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">M2 <span>LIMITED</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Corporate Profile</a></li>
+                <li><a href="#location">Headquarters</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <h1>M2 (PVT.) LIMITED</h1>
+            <p>Defining Corporate Excellence & Strategic Innovation.</p>
+            <a href="#profile" class="btn">Explore Profile</a>
+        </div>
+    </section>
+
+    <section id="profile" class="profile-section">
+        <div class="container">
+            <h2 class="section-title">Corporate Profile</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>Company Title</h3>
+                    <p>M2 (Pvt.) Limited</p>
+                </div>
+                <div class="card">
+                    <h3>Registration No.</h3>
+                    <p>0084422</p>
+                </div>
+                <div class="card">
+                    <h3>Incorporation Date</h3>
+                    <p>28-October-2023</p>
+                </div>
+                <div class="card">
+                    <h3>DUNS ID</h3>
+                    <p>850406709</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="info-section">
+        <div class="container">
+            <h3>Registered Corporate Office</h3>
+            <p>Basement, Plot 7C/1 6th Zamzama Commercial Lane Karachi South, 75600 Pakistan</p>
+            
+            <div class="tax-badge">
+                Tax Jurisdiction: <strong>CRO Karachi</strong>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <span>M2 (Pvt.) Limited</span>. Powered by Strategic Corporate Excellence.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
